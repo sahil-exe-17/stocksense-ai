@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+vaderSentiment
+scikit-learn
+pandas
+numpy
+yfinance
+xgboost
